@@ -1,0 +1,6 @@
+2026-08-26 16:42:10 INFO BA application started
+2026-08-26 16:43:01 INFO Health check successful
+2026-08-26 16:47:22 WARNING Slow response from dependency
+2026-08-26 16:48:09 ERROR Database connection timeout
+2026-08-26 16:48:09 ERROR Exception: unable to obtain database connection
+2026-08-26 16:49:00 INFO Retry scheduled
